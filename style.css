@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  box-sizing: border-box; 
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px; 
+  background-color: rgb(119, 89, 60);
+  color: white;
+}
+
+.nav-kiri {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-kanan {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+
+.nav-kanan a {
+  text-decoration: none;
+  color: white;
+}
+
+.home {
+  display: flex;
+  background-color: pink;
+  color: white;
+  padding-top: 60px; 
+}
+
+.home-kiri {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+}
+
+.home-kanan {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.foto {
+  display: flex;
+  width: 250px;
+  height: auto;
+  padding: 0 20px;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background-color: grey;
+  color: white;
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  background-color: pink;
+  color: white
+}
+
+about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    background-color: pink;
+    color: white
+}
+
+.about div a {
+    text-decoration: none;
+    color: pink;
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
